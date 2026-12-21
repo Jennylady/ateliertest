@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#dfd7c8" />
+    <title>Chriskely — Atelier en coupe</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="world" aria-label="Maquette architecturale interactive"></main>
+    <header>
+      <a class="signature" href="#">Chriskely<span>.</span></a
+      ><button id="contact">Contact</button>
+    </header>
+    <div id="identity">Fitahiana Christalin Ratsimbazafy</div>
+    <nav id="markers" aria-label="Étages">
+      <button data-floor="projets">Projets</button
+      ><button data-floor="competitions">Compétitions</button
+      ><button data-floor="recherche">Recherche</button>
+    </nav>
+    <footer id="home">
+      <label for="cut">Écarter les étages</label
+      ><input id="cut" type="range" min="0" max="100" value="0" /><small
+        >Glisser pour tourner · Sélectionner un étage</small
+      >
+    </footer>
+    <section id="room" hidden aria-label="Exploration">
+      <button id="back">Maquette</button>
+      <div class="legend">
+        <div class="kicker" id="kicker"></div>
+        <h1 id="title"></h1>
+        <p id="description"></p>
+        <div id="links"></div>
+      </div>
+      <div id="steps">
+        <button id="prev" aria-label="Précédent">←</button
+        ><output id="count"></output
+        ><button id="next" aria-label="Suivant">→</button>
+      </div>
+    </section>
+    <div id="error" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
